@@ -1,5 +1,3 @@
-# DeepWiki by Cognition AI
-
 * [Portfolio](https://deepwiki.com/k1729p/Portfolio)
 	* [Miscellany](https://deepwiki.com/k1729p/Miscellany)
 	* [Study01](https://deepwiki.com/k1729p/Study01)
